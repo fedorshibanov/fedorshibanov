@@ -48,13 +48,16 @@ Hi! 👋 I am a Unity Developer with 4 years of experience in game development. 
 </p>
 ### 📈 Contribution Graph
 
+<!--
+
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=fedorshibanov&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
-
-### 🎯 Projects
+-->
 
 <!--
+### 🎯 Projects
+
 Скопируйте <p>...</p> для следующего ряда из двух карточек.
 Замените href на ссылку проекта, alt — на название.
 Название внутри карточки меняется в <text> соответствующего SVG в assets/projects/.
@@ -65,7 +68,6 @@ href="data:image/png;base64,BASE64_ВАШЕЙ_КАРТИНКИ" preserveAspectRa
 Сохраняйте width="49%" у картинок без фиксированной высоты.
 Пробел между ссылками оставляет небольшой промежуток между карточками.
 PROJECT_1 и PROJECT_2 — шаблоны: замените ссылки перед публикацией.
--->
 
 <p align="center">
   <a href="https://github.com/fedorshibanov/PROJECT_1"><img src="assets/projects/project-1.svg" width="49%" alt="Project 1" /></a>
@@ -74,3 +76,4 @@ PROJECT_1 и PROJECT_2 — шаблоны: замените ссылки пер�
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/fedorshibanov">fedorshibanov</a></i></p>
+-->
